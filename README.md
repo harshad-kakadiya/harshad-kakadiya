@@ -1,8 +1,8 @@
 <h1 align="center">👋 Hello there !</h1>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20views&color=0e75b6&style=flat" alt="YOUR_USERNAME" />
-  <img src="https://img.shields.io/github/followers/YOUR_USERNAME?label=Follow&style=social" />
+  <img src="https://komarev.com/ghpvc/?username=harshad-kakadiya&label=Profile%20views&color=0e75b6&style=flat" alt="YOUR_USERNAME" />
+  <img src="https://img.shields.io/github/followers/harshad-kakadiya?label=Follow&style=social" />
   <img src="https://img.shields.io/badge/build-passing-brightgreen" />
 </p>
 
